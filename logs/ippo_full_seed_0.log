@@ -1,0 +1,415 @@
+/Users/rashmism/Desktop/IPPO_MAPPO/epymarl/.venv312/lib/python3.12/site-packages/sacred/dependencies.py:11: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+/Users/rashmism/Desktop/IPPO_MAPPO/epymarl/src/envs/gymma.py:16: UserWarning: PettingZoo is not installed, so these environments will not be available! To install, run `pip install pettingzoo`
+  warnings.warn(
+/Users/rashmism/Desktop/IPPO_MAPPO/epymarl/src/envs/gymma.py:23: UserWarning: VMAS is not installed, so these environments will not be available! To install, run `pip install 'vmas[gymnasium]'`
+  warnings.warn(
+[DEBUG 01:08:47] git.cmd Popen(['git', 'version'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:47] git.cmd Popen(['git', 'version'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:47] git.util sys.platform='darwin', git_executable='git'
+[DEBUG 01:08:47] git.cmd Popen(['git', 'diff', '--cached', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:47] git.cmd Popen(['git', 'diff', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:47] git.cmd Popen(['git', 'cat-file', '--batch-check'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=<valid stream>, shell=False, universal_newlines=False)
+[DEBUG 01:08:47] git.util sys.platform='darwin', git_executable='git'
+[DEBUG 01:08:47] git.cmd Popen(['git', 'diff', '--cached', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:47] git.cmd Popen(['git', 'diff', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:47] git.cmd Popen(['git', 'cat-file', '--batch-check'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=<valid stream>, shell=False, universal_newlines=False)
+[DEBUG 01:08:47] git.util sys.platform='darwin', git_executable='git'
+[DEBUG 01:08:47] git.cmd Popen(['git', 'diff', '--cached', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:47] git.cmd Popen(['git', 'diff', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:47] git.cmd Popen(['git', 'cat-file', '--batch-check'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=<valid stream>, shell=False, universal_newlines=False)
+[INFO 01:08:47] root Saving to FileStorageObserver in results/sacred.
+[DEBUG 01:08:47] pymarl Using capture mode "fd"
+[INFO 01:08:47] pymarl Running command 'my_main'
+[INFO 01:08:47] pymarl Started run with ID "5"
+[DEBUG 01:08:47] pymarl Starting Heartbeat
+[DEBUG 01:08:47] my_main Started
+[WARNING 01:08:47] my_main CUDA flag use_cuda was switched OFF automatically because no CUDA devices are available!
+[INFO 01:08:47] my_main Experiment Parameters:
+[INFO 01:08:47] my_main 
+
+{   'action_selector': 'soft_policies',
+    'add_value_last_step': True,
+    'agent': 'rnn',
+    'agent_output_type': 'pi_logits',
+    'batch_size': 10,
+    'batch_size_run': 10,
+    'buffer_cpu_only': True,
+    'buffer_size': 10,
+    'checkpoint_path': '',
+    'common_reward': True,
+    'critic_type': 'ac_critic',
+    'entropy_coef': 0.001,
+    'env': 'gymma',
+    'env_args': {   'key': 'rware:rware-tiny-2ag-v2',
+                    'pretrained_wrapper': None,
+                    'seed': 0,
+                    'time_limit': 500},
+    'epochs': 4,
+    'eps_clip': 0.2,
+    'evaluate': False,
+    'gamma': 0.99,
+    'grad_norm_clip': 10,
+    'hidden_dim': 128,
+    'hypergroup': None,
+    'label': 'default_label',
+    'learner': 'ppo_learner',
+    'learner_log_interval': 10000,
+    'load_step': 0,
+    'local_results_path': 'results',
+    'log_interval': 50000,
+    'lr': 0.0003,
+    'mac': 'basic_mac',
+    'mask_before_softmax': True,
+    'name': 'ippo',
+    'obs_agent_id': True,
+    'obs_individual_obs': False,
+    'obs_last_action': False,
+    'optim_alpha': 0.99,
+    'optim_eps': 1e-05,
+    'q_nstep': 5,
+    'render': False,
+    'repeat_id': 1,
+    'reward_scalarisation': 'sum',
+    'runner': 'parallel',
+    'runner_log_interval': 10000,
+    'save_model': True,
+    'save_model_interval': 500000,
+    'save_replay': False,
+    'seed': 0,
+    'standardise_returns': False,
+    'standardise_rewards': True,
+    't_max': 500000,
+    'target_update_interval_or_tau': 0.01,
+    'test_greedy': True,
+    'test_interval': 50000,
+    'test_nepisode': 20,
+    'use_cuda': False,
+    'use_rnn': True,
+    'use_tensorboard': False,
+    'use_wandb': False,
+    'wandb_mode': 'offline',
+    'wandb_project': None,
+    'wandb_save_model': False,
+    'wandb_team': None}
+
+/Users/rashmism/Desktop/IPPO_MAPPO/epymarl/.venv312/lib/python3.12/site-packages/sacred/dependencies.py:11: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+/Users/rashmism/Desktop/IPPO_MAPPO/epymarl/.venv312/lib/python3.12/site-packages/sacred/dependencies.py:11: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+/Users/rashmism/Desktop/IPPO_MAPPO/epymarl/.venv312/lib/python3.12/site-packages/sacred/dependencies.py:11: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+/Users/rashmism/Desktop/IPPO_MAPPO/epymarl/.venv312/lib/python3.12/site-packages/sacred/dependencies.py:11: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+/Users/rashmism/Desktop/IPPO_MAPPO/epymarl/.venv312/lib/python3.12/site-packages/sacred/dependencies.py:11: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+/Users/rashmism/Desktop/IPPO_MAPPO/epymarl/.venv312/lib/python3.12/site-packages/sacred/dependencies.py:11: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+/Users/rashmism/Desktop/IPPO_MAPPO/epymarl/.venv312/lib/python3.12/site-packages/sacred/dependencies.py:11: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+/Users/rashmism/Desktop/IPPO_MAPPO/epymarl/.venv312/lib/python3.12/site-packages/sacred/dependencies.py:11: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+/Users/rashmism/Desktop/IPPO_MAPPO/epymarl/.venv312/lib/python3.12/site-packages/sacred/dependencies.py:11: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+/Users/rashmism/Desktop/IPPO_MAPPO/epymarl/.venv312/lib/python3.12/site-packages/sacred/dependencies.py:11: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+/Users/rashmism/Desktop/IPPO_MAPPO/epymarl/src/envs/gymma.py:16: UserWarning: PettingZoo is not installed, so these environments will not be available! To install, run `pip install pettingzoo`
+  warnings.warn(
+/Users/rashmism/Desktop/IPPO_MAPPO/epymarl/src/envs/gymma.py:23: UserWarning: VMAS is not installed, so these environments will not be available! To install, run `pip install 'vmas[gymnasium]'`
+  warnings.warn(
+/Users/rashmism/Desktop/IPPO_MAPPO/epymarl/src/envs/gymma.py:16: UserWarning: PettingZoo is not installed, so these environments will not be available! To install, run `pip install pettingzoo`
+  warnings.warn(
+/Users/rashmism/Desktop/IPPO_MAPPO/epymarl/src/envs/gymma.py:23: UserWarning: VMAS is not installed, so these environments will not be available! To install, run `pip install 'vmas[gymnasium]'`
+  warnings.warn(
+/Users/rashmism/Desktop/IPPO_MAPPO/epymarl/src/envs/gymma.py:16: UserWarning: PettingZoo is not installed, so these environments will not be available! To install, run `pip install pettingzoo`
+  warnings.warn(
+/Users/rashmism/Desktop/IPPO_MAPPO/epymarl/src/envs/gymma.py:23: UserWarning: VMAS is not installed, so these environments will not be available! To install, run `pip install 'vmas[gymnasium]'`
+  warnings.warn(
+/Users/rashmism/Desktop/IPPO_MAPPO/epymarl/src/envs/gymma.py:16: UserWarning: PettingZoo is not installed, so these environments will not be available! To install, run `pip install pettingzoo`
+  warnings.warn(
+/Users/rashmism/Desktop/IPPO_MAPPO/epymarl/src/envs/gymma.py:23: UserWarning: VMAS is not installed, so these environments will not be available! To install, run `pip install 'vmas[gymnasium]'`
+  warnings.warn(
+/Users/rashmism/Desktop/IPPO_MAPPO/epymarl/src/envs/gymma.py:16: UserWarning: PettingZoo is not installed, so these environments will not be available! To install, run `pip install pettingzoo`
+  warnings.warn(
+/Users/rashmism/Desktop/IPPO_MAPPO/epymarl/src/envs/gymma.py:23: UserWarning: VMAS is not installed, so these environments will not be available! To install, run `pip install 'vmas[gymnasium]'`
+  warnings.warn(
+/Users/rashmism/Desktop/IPPO_MAPPO/epymarl/src/envs/gymma.py:16: UserWarning: PettingZoo is not installed, so these environments will not be available! To install, run `pip install pettingzoo`
+  warnings.warn(
+/Users/rashmism/Desktop/IPPO_MAPPO/epymarl/src/envs/gymma.py:23: UserWarning: VMAS is not installed, so these environments will not be available! To install, run `pip install 'vmas[gymnasium]'`
+  warnings.warn(
+/Users/rashmism/Desktop/IPPO_MAPPO/epymarl/src/envs/gymma.py:16: UserWarning: PettingZoo is not installed, so these environments will not be available! To install, run `pip install pettingzoo`
+  warnings.warn(
+/Users/rashmism/Desktop/IPPO_MAPPO/epymarl/src/envs/gymma.py:23: UserWarning: VMAS is not installed, so these environments will not be available! To install, run `pip install 'vmas[gymnasium]'`
+  warnings.warn(
+/Users/rashmism/Desktop/IPPO_MAPPO/epymarl/src/envs/gymma.py:16: UserWarning: PettingZoo is not installed, so these environments will not be available! To install, run `pip install pettingzoo`
+  warnings.warn(
+/Users/rashmism/Desktop/IPPO_MAPPO/epymarl/src/envs/gymma.py:23: UserWarning: VMAS is not installed, so these environments will not be available! To install, run `pip install 'vmas[gymnasium]'`
+  warnings.warn(
+/Users/rashmism/Desktop/IPPO_MAPPO/epymarl/src/envs/gymma.py:16: UserWarning: PettingZoo is not installed, so these environments will not be available! To install, run `pip install pettingzoo`
+  warnings.warn(
+/Users/rashmism/Desktop/IPPO_MAPPO/epymarl/src/envs/gymma.py:23: UserWarning: VMAS is not installed, so these environments will not be available! To install, run `pip install 'vmas[gymnasium]'`
+  warnings.warn(
+/Users/rashmism/Desktop/IPPO_MAPPO/epymarl/src/envs/gymma.py:16: UserWarning: PettingZoo is not installed, so these environments will not be available! To install, run `pip install pettingzoo`
+  warnings.warn(
+/Users/rashmism/Desktop/IPPO_MAPPO/epymarl/src/envs/gymma.py:23: UserWarning: VMAS is not installed, so these environments will not be available! To install, run `pip install 'vmas[gymnasium]'`
+  warnings.warn(
+[DEBUG 01:08:50] git.cmd Popen(['git', 'version'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.cmd Popen(['git', 'version'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.cmd Popen(['git', 'version'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.cmd Popen(['git', 'version'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.cmd Popen(['git', 'version'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.cmd Popen(['git', 'version'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.cmd Popen(['git', 'version'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.util sys.platform='darwin', git_executable='git'
+[DEBUG 01:08:50] git.cmd Popen(['git', 'version'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.cmd Popen(['git', 'diff', '--cached', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.util sys.platform='darwin', git_executable='git'
+[DEBUG 01:08:50] git.cmd Popen(['git', 'diff', '--cached', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.cmd Popen(['git', 'version'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.cmd Popen(['git', 'version'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.util sys.platform='darwin', git_executable='git'
+[DEBUG 01:08:50] git.cmd Popen(['git', 'diff', '--cached', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.cmd Popen(['git', 'version'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.cmd Popen(['git', 'diff', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.cmd Popen(['git', 'version'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.cmd Popen(['git', 'version'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.cmd Popen(['git', 'diff', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.util sys.platform='darwin', git_executable='git'
+[DEBUG 01:08:50] git.cmd Popen(['git', 'diff', '--cached', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.cmd Popen(['git', 'diff', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.cmd Popen(['git', 'version'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.cmd Popen(['git', 'version'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.util sys.platform='darwin', git_executable='git'
+[DEBUG 01:08:50] git.cmd Popen(['git', 'diff', '--cached', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.cmd Popen(['git', 'cat-file', '--batch-check'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=<valid stream>, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.util sys.platform='darwin', git_executable='git'
+[DEBUG 01:08:50] git.cmd Popen(['git', 'diff', '--cached', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.cmd Popen(['git', 'cat-file', '--batch-check'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=<valid stream>, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.cmd Popen(['git', 'version'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.cmd Popen(['git', 'diff', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.cmd Popen(['git', 'cat-file', '--batch-check'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=<valid stream>, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.util sys.platform='darwin', git_executable='git'
+[DEBUG 01:08:50] git.cmd Popen(['git', 'version'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.cmd Popen(['git', 'diff', '--cached', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.cmd Popen(['git', 'version'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.cmd Popen(['git', 'diff', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.util sys.platform='darwin', git_executable='git'
+[DEBUG 01:08:50] git.cmd Popen(['git', 'diff', '--cached', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.cmd Popen(['git', 'version'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.cmd Popen(['git', 'diff', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.util sys.platform='darwin', git_executable='git'
+[DEBUG 01:08:50] git.cmd Popen(['git', 'cat-file', '--batch-check'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=<valid stream>, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.cmd Popen(['git', 'diff', '--cached', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.cmd Popen(['git', 'diff', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.util sys.platform='darwin', git_executable='git'
+[DEBUG 01:08:50] git.cmd Popen(['git', 'diff', '--cached', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.util sys.platform='darwin', git_executable='git'
+[DEBUG 01:08:50] git.cmd Popen(['git', 'version'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.cmd Popen(['git', 'diff', '--cached', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.cmd Popen(['git', 'diff', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.cmd Popen(['git', 'cat-file', '--batch-check'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=<valid stream>, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.util sys.platform='darwin', git_executable='git'
+[DEBUG 01:08:50] git.cmd Popen(['git', 'diff', '--cached', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.cmd Popen(['git', 'cat-file', '--batch-check'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=<valid stream>, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.cmd Popen(['git', 'diff', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.util sys.platform='darwin', git_executable='git'
+[DEBUG 01:08:50] git.cmd Popen(['git', 'diff', '--cached', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.cmd Popen(['git', 'diff', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.cmd Popen(['git', 'cat-file', '--batch-check'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=<valid stream>, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.util sys.platform='darwin', git_executable='git'
+[DEBUG 01:08:50] git.cmd Popen(['git', 'diff', '--cached', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.cmd Popen(['git', 'cat-file', '--batch-check'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=<valid stream>, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.cmd Popen(['git', 'diff', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.util sys.platform='darwin', git_executable='git'
+[DEBUG 01:08:50] git.cmd Popen(['git', 'diff', '--cached', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.cmd Popen(['git', 'diff', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.cmd Popen(['git', 'cat-file', '--batch-check'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=<valid stream>, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.cmd Popen(['git', 'diff', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.cmd Popen(['git', 'cat-file', '--batch-check'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=<valid stream>, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.util sys.platform='darwin', git_executable='git'
+[DEBUG 01:08:50] git.cmd Popen(['git', 'diff', '--cached', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.util sys.platform='darwin', git_executable='git'
+[DEBUG 01:08:50] git.cmd Popen(['git', 'diff', '--cached', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.cmd Popen(['git', 'diff', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.cmd Popen(['git', 'cat-file', '--batch-check'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=<valid stream>, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.cmd Popen(['git', 'cat-file', '--batch-check'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=<valid stream>, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.cmd Popen(['git', 'diff', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.util sys.platform='darwin', git_executable='git'
+[DEBUG 01:08:50] git.util sys.platform='darwin', git_executable='git'
+[DEBUG 01:08:50] git.cmd Popen(['git', 'diff', '--cached', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.cmd Popen(['git', 'diff', '--cached', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.util sys.platform='darwin', git_executable='git'
+[DEBUG 01:08:50] git.cmd Popen(['git', 'diff', '--cached', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.cmd Popen(['git', 'diff', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.cmd Popen(['git', 'cat-file', '--batch-check'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=<valid stream>, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.cmd Popen(['git', 'cat-file', '--batch-check'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=<valid stream>, shell=False, universal_newlines=False)
+[DEBUG 01:08:50] git.cmd Popen(['git', 'diff', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:51] git.util sys.platform='darwin', git_executable='git'
+[DEBUG 01:08:51] git.util sys.platform='darwin', git_executable='git'
+[DEBUG 01:08:51] git.cmd Popen(['git', 'cat-file', '--batch-check'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=<valid stream>, shell=False, universal_newlines=False)
+[DEBUG 01:08:51] git.cmd Popen(['git', 'diff', '--cached', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:51] git.cmd Popen(['git', 'diff', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:51] git.cmd Popen(['git', 'diff', '--cached', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:51] git.cmd Popen(['git', 'diff', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:51] git.util sys.platform='darwin', git_executable='git'
+[DEBUG 01:08:51] git.cmd Popen(['git', 'diff', '--cached', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:51] git.cmd Popen(['git', 'diff', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:51] git.cmd Popen(['git', 'cat-file', '--batch-check'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=<valid stream>, shell=False, universal_newlines=False)
+[DEBUG 01:08:51] git.util sys.platform='darwin', git_executable='git'
+[DEBUG 01:08:51] git.cmd Popen(['git', 'cat-file', '--batch-check'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=<valid stream>, shell=False, universal_newlines=False)
+[DEBUG 01:08:51] git.cmd Popen(['git', 'diff', '--cached', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:51] git.cmd Popen(['git', 'cat-file', '--batch-check'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=<valid stream>, shell=False, universal_newlines=False)
+[DEBUG 01:08:51] git.util sys.platform='darwin', git_executable='git'
+[DEBUG 01:08:51] git.cmd Popen(['git', 'diff', '--cached', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:51] git.cmd Popen(['git', 'cat-file', '--batch-check'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=<valid stream>, shell=False, universal_newlines=False)
+[DEBUG 01:08:51] git.cmd Popen(['git', 'diff', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:51] git.cmd Popen(['git', 'diff', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:51] git.cmd Popen(['git', 'diff', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:51] git.cmd Popen(['git', 'cat-file', '--batch-check'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=<valid stream>, shell=False, universal_newlines=False)
+[DEBUG 01:08:51] git.util sys.platform='darwin', git_executable='git'
+[DEBUG 01:08:51] git.cmd Popen(['git', 'diff', '--cached', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:51] git.util sys.platform='darwin', git_executable='git'
+[DEBUG 01:08:51] git.cmd Popen(['git', 'diff', '--cached', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:51] git.cmd Popen(['git', 'diff', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:51] git.cmd Popen(['git', 'cat-file', '--batch-check'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=<valid stream>, shell=False, universal_newlines=False)
+[DEBUG 01:08:51] git.cmd Popen(['git', 'diff', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:51] git.cmd Popen(['git', 'cat-file', '--batch-check'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=<valid stream>, shell=False, universal_newlines=False)
+[DEBUG 01:08:51] git.cmd Popen(['git', 'cat-file', '--batch-check'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=<valid stream>, shell=False, universal_newlines=False)
+[DEBUG 01:08:51] git.cmd Popen(['git', 'diff', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:51] git.cmd Popen(['git', 'cat-file', '--batch-check'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=<valid stream>, shell=False, universal_newlines=False)
+[DEBUG 01:08:51] git.cmd Popen(['git', 'diff', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:51] git.cmd Popen(['git', 'cat-file', '--batch-check'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=<valid stream>, shell=False, universal_newlines=False)
+[DEBUG 01:08:51] git.util sys.platform='darwin', git_executable='git'
+[DEBUG 01:08:51] git.cmd Popen(['git', 'diff', '--cached', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:51] git.util sys.platform='darwin', git_executable='git'
+[DEBUG 01:08:51] git.cmd Popen(['git', 'diff', '--cached', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:51] git.cmd Popen(['git', 'cat-file', '--batch-check'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=<valid stream>, shell=False, universal_newlines=False)
+[DEBUG 01:08:51] git.cmd Popen(['git', 'cat-file', '--batch-check'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=<valid stream>, shell=False, universal_newlines=False)
+[DEBUG 01:08:51] git.cmd Popen(['git', 'diff', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:51] git.util sys.platform='darwin', git_executable='git'
+[DEBUG 01:08:51] git.cmd Popen(['git', 'diff', '--cached', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:51] git.cmd Popen(['git', 'diff', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:51] git.cmd Popen(['git', 'cat-file', '--batch-check'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=<valid stream>, shell=False, universal_newlines=False)
+[DEBUG 01:08:51] git.cmd Popen(['git', 'diff', '--abbrev=40', '--full-index', '--raw'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:08:51] git.cmd Popen(['git', 'cat-file', '--batch-check'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=<valid stream>, shell=False, universal_newlines=False)
+[DEBUG 01:08:51] git.cmd Popen(['git', 'cat-file', '--batch-check'], cwd=/Users/rashmism/Desktop/IPPO_MAPPO/epymarl, stdin=<valid stream>, shell=False, universal_newlines=False)
+[INFO 01:08:52] my_main Beginning training for 500000 timesteps
+/Users/rashmism/Desktop/IPPO_MAPPO/epymarl/src/components/episode_buffer.py:93: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /Users/runner/work/pytorch/pytorch/torch/csrc/autograd/python_variable_indexing.cpp:381.)
+  target["filled"][slices] = 1
+/Users/rashmism/Desktop/IPPO_MAPPO/epymarl/src/components/episode_buffer.py:105: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /Users/runner/work/pytorch/pytorch/torch/csrc/autograd/python_variable_indexing.cpp:381.)
+  self._check_safe_view(v, target[k][_slices])
+/Users/rashmism/Desktop/IPPO_MAPPO/epymarl/src/components/episode_buffer.py:106: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /Users/runner/work/pytorch/pytorch/torch/csrc/autograd/python_variable_indexing.cpp:381.)
+  target[k][_slices] = v.view_as(target[k][_slices])
+/Users/rashmism/Desktop/IPPO_MAPPO/epymarl/src/components/episode_buffer.py:110: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /Users/runner/work/pytorch/pytorch/torch/csrc/autograd/python_variable_indexing.cpp:381.)
+  v = target[k][_slices]
+/Users/rashmism/Desktop/IPPO_MAPPO/epymarl/src/components/episode_buffer.py:113: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /Users/runner/work/pytorch/pytorch/torch/csrc/autograd/python_variable_indexing.cpp:381.)
+  target[new_k][_slices] = v.view_as(target[new_k][_slices])
+/Users/rashmism/Desktop/IPPO_MAPPO/epymarl/.venv312/lib/python3.12/site-packages/gymnasium/utils/passive_env_checker.py:336: UserWarning: [33mWARN: The reward returned by `step()` must be a float, int, np.integer or np.floating, actual type: <class 'list'>[0m
+  logger.warn(
+/Users/rashmism/Desktop/IPPO_MAPPO/epymarl/.venv312/lib/python3.12/site-packages/gymnasium/utils/passive_env_checker.py:336: UserWarning: [33mWARN: The reward returned by `step()` must be a float, int, np.integer or np.floating, actual type: <class 'list'>[0m
+  logger.warn(
+/Users/rashmism/Desktop/IPPO_MAPPO/epymarl/.venv312/lib/python3.12/site-packages/gymnasium/utils/passive_env_checker.py:336: UserWarning: [33mWARN: The reward returned by `step()` must be a float, int, np.integer or np.floating, actual type: <class 'list'>[0m
+  logger.warn(
+/Users/rashmism/Desktop/IPPO_MAPPO/epymarl/.venv312/lib/python3.12/site-packages/gymnasium/utils/passive_env_checker.py:336: UserWarning: [33mWARN: The reward returned by `step()` must be a float, int, np.integer or np.floating, actual type: <class 'list'>[0m
+  logger.warn(
+/Users/rashmism/Desktop/IPPO_MAPPO/epymarl/.venv312/lib/python3.12/site-packages/gymnasium/utils/passive_env_checker.py:336: UserWarning: [33mWARN: The reward returned by `step()` must be a float, int, np.integer or np.floating, actual type: <class 'list'>[0m
+  logger.warn(
+/Users/rashmism/Desktop/IPPO_MAPPO/epymarl/.venv312/lib/python3.12/site-packages/gymnasium/utils/passive_env_checker.py:336: UserWarning: [33mWARN: The reward returned by `step()` must be a float, int, np.integer or np.floating, actual type: <class 'list'>[0m
+  logger.warn(
+/Users/rashmism/Desktop/IPPO_MAPPO/epymarl/.venv312/lib/python3.12/site-packages/gymnasium/utils/passive_env_checker.py:336: UserWarning: [33mWARN: The reward returned by `step()` must be a float, int, np.integer or np.floating, actual type: <class 'list'>[0m
+  logger.warn(
+/Users/rashmism/Desktop/IPPO_MAPPO/epymarl/.venv312/lib/python3.12/site-packages/gymnasium/utils/passive_env_checker.py:336: UserWarning: [33mWARN: The reward returned by `step()` must be a float, int, np.integer or np.floating, actual type: <class 'list'>[0m
+  logger.warn(
+/Users/rashmism/Desktop/IPPO_MAPPO/epymarl/.venv312/lib/python3.12/site-packages/gymnasium/utils/passive_env_checker.py:336: UserWarning: [33mWARN: The reward returned by `step()` must be a float, int, np.integer or np.floating, actual type: <class 'list'>[0m
+  logger.warn(
+/Users/rashmism/Desktop/IPPO_MAPPO/epymarl/.venv312/lib/python3.12/site-packages/gymnasium/utils/passive_env_checker.py:336: UserWarning: [33mWARN: The reward returned by `step()` must be a float, int, np.integer or np.floating, actual type: <class 'list'>[0m
+  logger.warn(
+/Users/rashmism/Desktop/IPPO_MAPPO/epymarl/src/components/episode_buffer.py:152: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /Users/runner/work/pytorch/pytorch/torch/csrc/autograd/python_variable_indexing.cpp:381.)
+  new_data.transition_data[k] = v[item]
+[INFO 01:08:53] my_main t_env: 5000 / 500000
+[INFO 01:08:53] my_main Estimated time left: 9 seconds. Time passed: 1 seconds
+[INFO 01:08:53] my_main Saving models to results/models/ippo_seed0_rware_rware-tiny-2ag-v2_2026-12-03 01_08_47.285338/5000
+[INFO 01:09:01] my_main Recent Stats | t_env:      50000 | Episode:      100
+advantage_mean:            0.0104	agent_grad_norm:           0.0486	critic_grad_norm:          0.2228	critic_loss:               6.7205
+ep_length_mean:          500.0000	pg_loss:                  -0.0144	pi_max:                    0.2396	q_taken_mean:             -0.1400
+return_mean:               0.0100	return_std:                0.0436	target_mean:              -0.1296	td_error_abs:              0.0724
+test_ep_length_mean:     500.0000	test_return_mean:          0.0000	test_return_std:           0.0000	
+[INFO 01:09:02] my_main t_env: 55000 / 500000
+[INFO 01:09:02] my_main Estimated time left: 1 minutes, 24 seconds. Time passed: 10 seconds
+[INFO 01:09:10] my_main Recent Stats | t_env:     100000 | Episode:      200
+advantage_mean:           -0.0175	agent_grad_norm:           0.0033	critic_grad_norm:          0.2406	critic_loss:               0.0066
+ep_length_mean:          500.0000	pg_loss:                   0.0159	pi_max:                    0.3163	q_taken_mean:             -0.1501
+return_mean:               0.0100	return_std:                0.0436	target_mean:              -0.1675	td_error_abs:              0.0598
+test_ep_length_mean:     500.0000	test_return_mean:          0.0250	test_return_std:           0.1090	
+[INFO 01:09:11] my_main t_env: 105000 / 500000
+[INFO 01:09:11] my_main Estimated time left: 1 minutes, 12 seconds. Time passed: 19 seconds
+[INFO 01:09:20] my_main Recent Stats | t_env:     150000 | Episode:      300
+advantage_mean:            0.0485	agent_grad_norm:           0.1480	critic_grad_norm:          0.4683	critic_loss:              18.4728
+ep_length_mean:          500.0000	pg_loss:                  -0.0555	pi_max:                    0.4181	q_taken_mean:             -0.1000
+return_mean:               0.0600	return_std:                0.1750	target_mean:              -0.0515	td_error_abs:              0.1953
+test_ep_length_mean:     500.0000	test_return_mean:          0.0167	test_return_std:           0.0726	
+[INFO 01:09:20] my_main t_env: 155000 / 500000
+[INFO 01:09:20] my_main Estimated time left: 1 minutes, 3 seconds. Time passed: 28 seconds
+[INFO 01:09:29] my_main Recent Stats | t_env:     200000 | Episode:      400
+advantage_mean:            0.0746	agent_grad_norm:           0.1067	critic_grad_norm:          0.5332	critic_loss:              17.7067
+ep_length_mean:          500.0000	pg_loss:                  -0.0797	pi_max:                    0.6697	q_taken_mean:             -0.1115
+return_mean:               0.0600	return_std:                0.2072	target_mean:              -0.0368	td_error_abs:              0.2322
+test_ep_length_mean:     500.0000	test_return_mean:          0.0125	test_return_std:           0.0545	
+[INFO 01:09:30] my_main t_env: 205000 / 500000
+[INFO 01:09:30] my_main Estimated time left: 54 seconds. Time passed: 38 seconds
+[INFO 01:09:38] my_main Recent Stats | t_env:     250000 | Episode:      500
+advantage_mean:            0.0173	agent_grad_norm:           0.1304	critic_grad_norm:          0.3788	critic_loss:              12.0345
+ep_length_mean:          500.0000	pg_loss:                  -0.0209	pi_max:                    0.7360	q_taken_mean:             -0.0769
+return_mean:               0.1100	return_std:                0.2986	target_mean:              -0.0597	td_error_abs:              0.2291
+test_ep_length_mean:     500.0000	test_return_mean:          0.0300	test_return_std:           0.1036	
+[INFO 01:09:39] my_main t_env: 255000 / 500000
+[INFO 01:09:39] my_main Estimated time left: 47 seconds. Time passed: 47 seconds
+[INFO 01:09:47] my_main Recent Stats | t_env:     300000 | Episode:      600
+advantage_mean:           -0.0042	agent_grad_norm:           0.0368	critic_grad_norm:          0.2093	critic_loss:               1.8155
+ep_length_mean:          500.0000	pg_loss:                   0.0036	pi_max:                    0.7808	q_taken_mean:             -0.1477
+return_mean:               0.0300	return_std:                0.1036	target_mean:              -0.1519	td_error_abs:              0.0736
+test_ep_length_mean:     500.0000	test_return_mean:          0.0400	test_return_std:           0.1472	
+[INFO 01:09:48] my_main t_env: 305000 / 500000
+[INFO 01:09:48] my_main Estimated time left: 34 seconds. Time passed: 56 seconds
+[INFO 01:09:56] my_main Recent Stats | t_env:     350000 | Episode:      700
+advantage_mean:            0.0355	agent_grad_norm:           0.1640	critic_grad_norm:          0.3639	critic_loss:              11.7006
+ep_length_mean:          500.0000	pg_loss:                  -0.0376	pi_max:                    0.7109	q_taken_mean:             -0.0785
+return_mean:               0.0800	return_std:                0.2300	target_mean:              -0.0429	td_error_abs:              0.2070
+test_ep_length_mean:     500.0000	test_return_mean:          0.0600	test_return_std:           0.1750	
+[INFO 01:09:57] my_main t_env: 355000 / 500000
+[INFO 01:09:57] my_main Estimated time left: 25 seconds. Time passed: 1 minutes, 5 seconds
+[INFO 01:10:05] my_main Recent Stats | t_env:     400000 | Episode:      800
+advantage_mean:            0.0069	agent_grad_norm:           0.0338	critic_grad_norm:          0.3497	critic_loss:               3.6853
+ep_length_mean:          500.0000	pg_loss:                  -0.0085	pi_max:                    0.5947	q_taken_mean:             -0.1172
+return_mean:               0.0400	return_std:                0.1150	target_mean:              -0.1103	td_error_abs:              0.1230
+test_ep_length_mean:     500.0000	test_return_mean:          0.0600	test_return_std:           0.1750	
+[INFO 01:10:06] my_main t_env: 405000 / 500000
+[INFO 01:10:06] my_main Estimated time left: 16 seconds. Time passed: 1 minutes, 14 seconds
+[INFO 01:10:14] my_main Recent Stats | t_env:     450000 | Episode:      900
+advantage_mean:            0.0313	agent_grad_norm:           0.0487	critic_grad_norm:          0.3649	critic_loss:               3.6958
+ep_length_mean:          500.0000	pg_loss:                  -0.0326	pi_max:                    0.8345	q_taken_mean:             -0.1413
+return_mean:               0.0200	return_std:                0.0600	target_mean:              -0.1100	td_error_abs:              0.0782
+test_ep_length_mean:     500.0000	test_return_mean:          0.0800	test_return_std:           0.2350	
+[INFO 01:10:15] my_main t_env: 455000 / 500000
+[INFO 01:10:15] my_main Estimated time left: 8 seconds. Time passed: 1 minutes, 23 seconds
+[INFO 01:10:23] my_main Recent Stats | t_env:     500000 | Episode:     1000
+advantage_mean:           -0.0285	agent_grad_norm:           0.0778	critic_grad_norm:          0.5790	critic_loss:               5.9791
+ep_length_mean:          500.0000	pg_loss:                   0.0272	pi_max:                    0.8003	q_taken_mean:             -0.0496
+return_mean:               0.0700	return_std:                0.2186	target_mean:              -0.0781	td_error_abs:              0.1612
+test_ep_length_mean:     500.0000	test_return_mean:          0.0700	test_return_std:           0.2186	
+[INFO 01:10:24] my_main t_env: 505000 / 500000
+[INFO 01:10:24] my_main Estimated time left: -. Time passed: 1 minutes, 32 seconds
+[INFO 01:10:24] my_main Saving models to results/models/ippo_seed0_rware_rware-tiny-2ag-v2_2026-12-03 01_08_47.285338/505000
+[INFO 01:10:24] my_main Finished Training
+[DEBUG 01:10:26] my_main Finished after 0:01:39.
+[INFO 01:10:26] pymarl Completed after 0:01:39
+Exiting Main
+Stopping all threads
+Thread Thread-1 is alive! Is daemon: False
+Thread joined
+Exiting script
+/Users/rashmism/Desktop/IPPO_MAPPO/epymarl/.venv312/lib/python3.12/site-packages/sacred/stdout_capturing.py:179: UserWarning: tee_stdout.wait timeout. Forcibly terminating.
+  warnings.warn("tee_stdout.wait timeout. Forcibly terminating.")
+/Users/rashmism/Desktop/IPPO_MAPPO/epymarl/.venv312/lib/python3.12/site-packages/sacred/stdout_capturing.py:185: UserWarning: tee_stderr.wait timeout. Forcibly terminating.
+  warnings.warn("tee_stderr.wait timeout. Forcibly terminating.")
+[DEBUG 01:10:28] pymarl Stopping Heartbeat
